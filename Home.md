@@ -38,7 +38,6 @@ Open the Window to check the data being produced
 
      kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic myFirstTopic--from-beginning
 
-Listen to Messages on Topic
 
 
 
