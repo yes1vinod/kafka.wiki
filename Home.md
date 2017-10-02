@@ -9,5 +9,15 @@
 1. Group ID implementation
 
 ## Installation Required:
-Download Apache Kafka and Zookeepr from https://kafka.apache.org/quickstart
+Download Apache Kafka and Zookeeper from https://kafka.apache.org/quickstart
 Set your PATH variable to point to ~\kafka_2.12-0.11.0.1\kafka_2.12-0.11.0.1\bin\windows\
+Starting the Kafka Server
+Starting the ZooKeeper Server
+Navigate to the Kafka folder
+Open 1st command Prompt
+
+    kafka-server-start.bat config\server.properties
+
+Open 2nd Command Prompt
+    
+    zookeeper-server-start.bat config\zookeeper.properties
