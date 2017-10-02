@@ -21,3 +21,24 @@ Open 1st command Prompt
 Open 2nd Command Prompt
     
     zookeeper-server-start.bat config\zookeeper.properties
+## Getting Started:
+Create your Topic
+
+    kafka-topics.bat --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic myFirstTopic
+
+Command to list down all your Topics
+    
+    kafka-topics.bat --describe --zookeeper localhost:2181 --topic my-replicated-topic
+    kafka-topics.bat --list --zookeeper localhost:2181
+
+Send Message to Topic
+    
+     kafka-console-producer.bat --broker-list localhost:9092 --topic myFirstTopic
+Open the Window to check the data being produced
+
+     kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic myFirstTopic--from-beginning
+
+Listen to Messages on Topic
+
+
+
