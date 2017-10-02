@@ -8,4 +8,6 @@
 1. Have two consumers listen to the topic
 1. Group ID implementation
 
- 
+## Installation Required:
+Download Apache Kafka and Zookeepr from https://kafka.apache.org/quickstart
+Set your PATH variable to point to ~\kafka_2.12-0.11.0.1\kafka_2.12-0.11.0.1\bin\windows\
